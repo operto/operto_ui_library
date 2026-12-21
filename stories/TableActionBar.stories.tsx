@@ -1,5 +1,5 @@
 import React from "react";
-import { ComponentStory, ComponentMeta } from "@storybook/react";
+import type { StoryFn, Meta } from "@storybook/react";
 import { ThemeProvider } from "styled-components";
 import { TableActionbar } from "../src/components/TableActionBar/TableActionBar";
 import { Typography } from "@mui/material";
@@ -10,9 +10,9 @@ export default {
   title: "TableActionbar/Table Action Bar",
   mode: "regular",
   component: TableActionbar,
-} as ComponentMeta<typeof TableActionbar>;
+} as Meta<typeof TableActionbar>;
 
-const Template: ComponentStory<typeof TableActionbar> = (args) => (
+const Template: StoryFn<typeof TableActionbar> = (args) => (
   <OpertoThemeProvider theme={OpertoTheme}>
     <TableActionbar {...args}></TableActionbar>
   </OpertoThemeProvider>

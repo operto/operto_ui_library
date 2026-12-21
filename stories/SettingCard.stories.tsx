@@ -1,5 +1,5 @@
 import React from "react";
-import { ComponentStory, ComponentMeta } from "@storybook/react";
+import type { StoryFn, Meta } from "@storybook/react";
 import { ThemeProvider } from "styled-components";
 import {
   MainLabel,
@@ -10,9 +10,9 @@ export default {
   title: "Cards/Setting Card",
   mode: "regular",
   component: SettingCard,
-} as ComponentMeta<typeof SettingCard>;
+} as Meta<typeof SettingCard>;
 
-const Template: ComponentStory<typeof SettingCard> = (args) => (
+const Template: StoryFn<typeof SettingCard> = (args) => (
   <ThemeProvider theme={{ ...args }}>
     <SettingCard {...args}>
       <MainLabel>Empty Content</MainLabel>

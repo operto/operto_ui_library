@@ -24,7 +24,10 @@ export default {
     peerDepsExternal(),
     resolve(),
     commonjs(),
-    typescript({ useTsconfigDeclarationDir: true }),
+    typescript({
+      include: ["**/*.ts", "**/*.tsx"],
+      useTsconfigDeclarationDir: true
+    }),
     postcss({
         extensions: ['.css']
     })

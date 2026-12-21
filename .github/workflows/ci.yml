@@ -47,3 +47,9 @@ jobs:
           corepack yarn@1.22.22 build-storybook --quiet
           test -s storybook-static/index.html
           test -s storybook-static/iframe.html
+          node <<'NODE'
+          const { entries } = require('./storybook-static/index.json');
+          if (!Object.values(entries).some(entry => entry.type === 'story')) {
+            throw new Error('No stories found in the Storybook build');
+          }
+          NODE
