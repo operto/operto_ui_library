@@ -1,5 +1,5 @@
 import React from "react";
-import { ComponentStory, ComponentMeta } from "@storybook/react";
+import type { StoryFn, Meta } from "@storybook/react";
 import { ThemeProvider } from "styled-components";
 import { OpertoTheme } from "../src/Themes";
 
@@ -9,9 +9,9 @@ export default {
   title: "Cards/AddCard",
   mode: "regular",
   component: AddCard,
-} as ComponentMeta<typeof AddCard>;
+} as Meta<typeof AddCard>;
 
-const Template: ComponentStory<typeof AddCard> = (args) => (
+const Template: StoryFn<typeof AddCard> = (args) => (
   <ThemeProvider theme={OpertoTheme}>
     <AddCard {...args}>Empty Card</AddCard>
   </ThemeProvider>
